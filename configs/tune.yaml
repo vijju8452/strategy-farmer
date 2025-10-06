@@ -1,0 +1,7 @@
+min_trades: 15
+min_pf: 1.2
+walk_forward:
+  train_window: 5
+  valid_window: 2
+n_trials: 20
+seed: 42

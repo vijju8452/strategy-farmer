@@ -1,0 +1,6 @@
+symbols:
+  - NIFTY
+  - BANKNIFTY
+options:
+  expiry_rule: "weekly"
+  strikes: ["ATM", "ITM", "OTM"]

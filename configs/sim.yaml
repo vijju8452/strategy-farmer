@@ -1,0 +1,13 @@
+capital: 100000
+slippage_bps: 3
+fees:
+  per_closed_trade: 50
+  profit_commission_pct: 0.2
+time_windows:
+  - { start: "09:15", end: "10:30" }
+  - { start: "11:30", end: "13:30" }
+risk:
+  max_daily_loss_pct: 15
+  max_concurrent_trades: 1
+report:
+  outdir: "./results"
